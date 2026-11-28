@@ -57,12 +57,14 @@ const AppDownloadSection = () => {
                                 <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Get it on Google Play" className="h-8 group-hover:opacity-90 transition-opacity" />
                             </Button>
 
-                            <Button variant="outline" className="h-14 px-8 border border-border text-foreground hover:bg-muted rounded-xl flex items-center gap-3 bg-card transition-all hover:-translate-y-1 shadow-sm">
-                                <Download className="w-5 h-5 text-primary" />
-                                <div className="text-left leading-tight">
-                                    <span className="block text-[10px] font-bold uppercase tracking-wider text-muted-foreground">{t('appDownload.downloadApk')}</span>
-                                    <span className="block text-sm font-bold">{t('appDownload.directLink')}</span>
-                                </div>
+                            <Button asChild variant="outline" className="h-14 px-8 border border-border text-foreground hover:bg-muted rounded-xl flex items-center gap-3 bg-card transition-all hover:-translate-y-1 shadow-sm">
+                                <a href="https://github.com/kchayta32/d-mind-web/releases/download/v2.0.0/D-MIND-v2.0.0.apk" download="D-MIND-v2.0.0.apk" rel="noopener noreferrer">
+                                    <Download className="w-5 h-5 text-primary" />
+                                    <div className="text-left leading-tight">
+                                        <span className="block text-[10px] font-bold uppercase tracking-wider text-muted-foreground">{t('appDownload.downloadApk')}</span>
+                                        <span className="block text-sm font-bold">{t('appDownload.directLink')}</span>
+                                    </div>
+                                </a>
                             </Button>
                         </div>
 

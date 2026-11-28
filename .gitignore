@@ -46,3 +46,7 @@ ratings.db
 
 .vercel
 .env*
+
+
+# Large APK binaries (hosted on GitHub Releases)
+public/downloads/*.apk

@@ -64,7 +64,14 @@
       "dest": "/news_web/index.html"
     },
     {
-      "src": "/((?!api|rag-web|arena|news_web|diagrams|assets|images|lovable-uploads|favicon\\.ico|robots\\.txt|.*\\..*).*)",
+      "src": "/downloads/D-MIND-v2.0.0.apk",
+      "status": 302,
+      "headers": {
+        "Location": "https://github.com/kchayta32/d-mind-web/releases/download/v2.0.0/D-MIND-v2.0.0.apk"
+      }
+    },
+    {
+      "src": "/((?!api|rag-web|arena|news_web|downloads|diagrams|assets|images|lovable-uploads|favicon\\.ico|robots\\.txt|.*\\..*).*)",
       "dest": "/index.html"
     },
     {
