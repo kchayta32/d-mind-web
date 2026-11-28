@@ -64,10 +64,10 @@
       "dest": "/news_web/index.html"
     },
     {
-      "src": "/downloads/D-MIND-v2.0.0.apk",
+      "src": "/downloads/D-MIND-v2.0.1.apk",
       "status": 302,
       "headers": {
-        "Location": "https://github.com/kchayta32/d-mind-web/releases/download/v2.0.0/D-MIND-v2.0.0.apk"
+        "Location": "https://github.com/kchayta32/d-mind-web/releases/download/v2.0.1/D-MIND-v2.0.1.apk"
       }
     },
     {

@@ -58,7 +58,7 @@ const AppDownloadSection = () => {
                             </Button>
 
                             <Button asChild variant="outline" className="h-14 px-8 border border-border text-foreground hover:bg-muted rounded-xl flex items-center gap-3 bg-card transition-all hover:-translate-y-1 shadow-sm">
-                                <a href="https://github.com/kchayta32/d-mind-web/releases/download/v2.0.0/D-MIND-v2.0.0.apk" download="D-MIND-v2.0.0.apk" rel="noopener noreferrer">
+                                <a href="https://github.com/kchayta32/d-mind-web/releases/download/v2.0.1/D-MIND-v2.0.1.apk" download="D-MIND-v2.0.1.apk" rel="noopener noreferrer">
                                     <Download className="w-5 h-5 text-primary" />
                                     <div className="text-left leading-tight">
                                         <span className="block text-[10px] font-bold uppercase tracking-wider text-muted-foreground">{t('appDownload.downloadApk')}</span>
